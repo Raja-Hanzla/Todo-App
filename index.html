@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="Images/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="media.css">
+</head>
+
+<body>
+    <div class="Main">
+        <div class="left">
+            <div class="logo-heading">
+                <span class="logo"><img src="Images/logo.png" alt="Logo"></span>
+                <h1 class="heading">Todo App</h1>
+                <button class=" addtask-btn-mobile">
+                        <img class="add-sign" src="Images/Add-sign.svg" alt="">
+                    </button>
+            </div>
+            <nav class="navbar">
+                <ul class="shift-tasks">
+                    <li class="All-Task active-tab"><span class="navbar-logos"><img src="Images/list-svg.svg"
+                                alt="All Tasks"></span>
+                        <h2 class="navbar-heading"><span class="desktop-text">All Tasks</span>
+                            <span class="mobile-text">All</span>
+                        </h2><span class="number-navboarli number-items-all">0</span>
+                    </li>
+                    <li class="Active-Task"><span class="navbar-logos"><img src="Images/circle-svg.svg"
+                                alt="Active"></span>
+                        <h2 class="navbar-heading">Active</h2><span class="number-navboarli number-items-active">0</span>
+                    </li>
+                    <li class="Completed-Task"><span class="navbar-logos"><img src="Images/ticked-svg.svg"
+                                alt="Completed"></span>
+                        <h2 class="navbar-heading">Completed</h2><span class="number-navboarli number-items-completed">0</span>
+                    </li>
+                    <li class="Today-Task"><span class="navbar-logos"><img src="Images/today-svg.svg"
+                                alt="Today"></span>
+                        <h2 class="navbar-heading">Today</h2><span class="number-navboarli number-items-today">0</span>
+                    </li>
+                </ul>
+            </nav>
+            <div class="footer footer-pc">
+                <div class="mheader"><span class="down-cloud"><img src="Images/Cloud-Download icon.svg" alt=""></span>
+                    <h2 class="cloud-sh">LocalStorage</h2>
+                </div>
+                <div class="paracont">
+                    <p class="cloud-about">Your tasks are saved automatically</p>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="alltasks">
+                <header class="alltasks-header">
+                    <h1 class="heading-meta">All Tasks</h1>
+                    <button class=" addtask-btn-pc">
+                        <img class="add-sign" src="Images/Add-sign.svg" alt=""> Add Task
+                    </button>
+                </header>
+                <div class="input-task">
+                    <input class="input-work" type="text" placeholder="What needs to be done?">
+                    <button class="add">Add</button>
+                </div>
+                <div class="edit-task">
+                    <input class="input-work-edit" type="text" placeholder="What needs to be changed?">
+                    <button class="edit-task-btn">Change</button>
+                </div>
+                <section class="tasks-section">
+                    <table class="Tasks-table">
+                        <tbody class="Tasks-alltasks">
+                       
+                           
+                        </tbody>
+                    </table>
+                </section>
+                <footer class="tasks-review">
+                    <div class="tasks-r-c tasks-r-c-alltasks"><span class="total-tasks">0 tasks total</span>·<span class="done-tasks">0
+                            completed</span></div>
+                           
+                </footer>
+            </div>
+            <div class="active">
+                <header class="alltasks-header">
+                    <h1 class="heading-meta">Active</h1>
+                    <button class="addtask-btn-pc">
+                        <img class="add-sign" src="Images/Add-sign.svg" alt=""> Add Task
+                    </button>
+                </header>
+                <div class="input-task">
+                    <input class="input-work" type="text" placeholder="What needs to be done?">
+                    <button class="add">Add</button>
+                </div>
+                <div class="edit-task">
+                    <input class="input-work-edit" type="text" placeholder="What needs to be changed?">
+                    <button class="edit-task-btn">Change</button>
+                </div>
+                <section class="tasks-section">
+                    <table class="Tasks-table">
+                        <tbody class="Tasks-active">
+                          
+                        </tbody>
+                    </table>
+                </section>
+                <footer class="tasks-review">
+                    <div class="tasks-r-c tasks-r-c-active"><span class="total-tasks">0 tasks total</span>·<span class="done-tasks">0
+                            completed</span></div>
+                </footer>
+            </div>
+            <div class="completed">
+                <header class="alltasks-header">
+                    <h1 class="heading-meta">Completed</h1>
+                </header>
+                <section class="tasks-section tasks-section-completed">
+                    <table class="Tasks-table ">
+                        <tbody class="Tasks-Completed">
+                        
+                        </tbody>
+                    </table>
+                </section>
+                <footer class="tasks-review">
+                    <div class="tasks-r-c tasks-r-c-completed"><span class="total-tasks">0 tasks total</span>·<span class="done-tasks">0
+                            completed</span></div>
+                </footer>
+            </div>
+            <div class="today">
+                <header class="alltasks-header">
+                    <h1 class="heading-meta">Today</h1>
+                    <button class="addtask-btn-pc">
+                        <img class="add-sign" src="Images/Add-sign.svg" alt=""> Add Task
+                    </button>
+                </header>
+                <div class="input-task">
+                    <input class="input-work" type="text" placeholder="What needs to be done?">
+                    <button class="add">Add</button>
+                </div>
+                <div class="edit-task">
+                    <input class="input-work-edit" type="text" placeholder="What needs to be changed?">
+                    <button class="edit-task-btn">Change</button>
+                </div>
+                <section class="tasks-section">
+                    <table class="Tasks-table">
+                        <tbody class="Tasks-Today">
+                        
+                        </tbody>
+                    </table>
+                </section>
+                <footer class="tasks-review">
+                    <div class="tasks-r-c tasks-r-c-today"><span class="total-tasks">0 tasks total</span>·<span class="done-tasks">0
+                            completed</span></div>
+                </footer>
+            </div>
+            <div class="footer  footer-mobile">
+            <div class="mheader"><span class="down-cloud"><img src="Images/Cloud-Download icon.svg" alt=""></span>
+                <h2 class="cloud-sh">LocalStorage</h2>
+            </div>
+            <div class="paracont">
+                <p class="cloud-about">Your tasks are saved automatically</p>
+            </div>
+        </div>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

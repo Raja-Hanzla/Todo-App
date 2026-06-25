@@ -1,0 +1,160 @@
+@media screen and (max-width: 600px) {
+    .left {
+        height: 17%;
+        width: 100%;
+        padding-bottom: 5%;
+        border: none;
+    }
+
+    .right {
+        height: 70%;
+        width: 100%;
+        border: none;
+    }
+
+    .Main {
+        flex-direction: column;
+    }
+
+    .footer-mobile {
+        display: block;
+    }
+
+    .footer-pc {
+        display: none;
+    }
+
+    .heading {
+        margin-left: 20%;
+    }
+
+    .navbar-logos,
+    .number-navboarli {
+        display: none;
+    }
+
+    .All-Task,
+    .Active-Task,
+    .Today-Task {
+        width: 20%;
+    }
+
+    .All-Task h2,
+    .Active-Task h2,
+    .Today-Task h2,
+    .Completed-Task h2 {
+        width: fit-content;
+        margin: 0 auto;
+    }
+
+    .Completed-Task {
+        width: 33%;
+    }
+
+    .shift-tasks li {
+        border-radius: var(--radius-xl);
+        text-align: center;
+        border: var(--border-main);
+        padding: var(--space-s);
+    }
+
+    .mobile-text {
+        display: block;
+    }
+
+    .desktop-text {
+        display: none;
+    }
+
+    .shift-tasks {
+        display: flex;
+        margin-top: var(--space-m);
+        font-size: var(--text-xs);
+        justify-content: space-between;
+    }
+
+    .heading-meta {
+        display: none;
+    }
+
+    .addtask-btn-mobile {
+        display: flex;
+        border: none;
+        outline: none;
+        background-color: #3333fc;
+        padding: var(--space-s);
+        font-size: var(--text-l);
+        color: white;
+        align-items: center;
+        gap: var(--space-s);
+        border-radius: var(--radius-m);
+        cursor: pointer;
+        margin-left: auto;
+    }
+
+    .addtask-btn-pc {
+        display: none;
+    }
+
+    .input-work {
+        border: none;
+        font-size: var(--text-l);
+    }
+
+    .input-work::placeholder {
+        font-size: var(--text-l);
+    }
+
+    .input-work:focus {
+        border: none;
+        outline: none;
+    }
+
+    .tasks-section {
+        margin-top: 5%;
+        max-height: 80%;
+    }
+
+    .active-svg,
+    .done-svg,
+    .delete-btn-svg {
+        width: 30px;
+        height: 30px;
+    }
+
+    .edit-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .edit,
+    .delete {
+        width: 8%;
+    }
+
+    .done-active {
+        width: 10%;
+    }
+
+    .task {
+        width: 76%;
+        overflow: hidden;
+    }
+
+    .tasks-r-c {
+        width: 50%;
+    }
+
+    .footer-mobile {
+        display: block;
+        border: var(--border-main);
+        padding: var(--space-m) var(--space-l);
+        border-radius: var(--radius-m);
+        background-color: #ffffff;
+      
+    }
+    .toast{
+        width: 35%;
+       left: 35%;
+    }
+}
