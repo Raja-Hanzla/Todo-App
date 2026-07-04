@@ -563,3 +563,9 @@ function EditTask_Trigger(e) {
         Tasks_section_Active.append(taskitem.cloneNode(true));
     }, { once: true })
 }
+
+
+// Adjust height
+// fontsize flaw
+// bottom fontsize
+// tabs height flaw
